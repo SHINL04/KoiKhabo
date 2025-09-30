@@ -1,19 +1,26 @@
-# Python
-venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.db
-*.sqlite3
+# Ignore everything by default
+*
 
-# Django
-staticfiles/
+# Include backend folder
+!koikhabo_backend/
+!koikhabo_backend/**
 
-# Node
-node_modules/
-build/
+# Include frontend admin and restaurant listing pages
+!koikhabo-frontend/src/pages/AdminDashboard.*
+!koikhabo-frontend/src/pages/AdminLogin.*
+!koikhabo-frontend/src/pages/RestaurantListing.*
+!koikhabo-frontend/src/components/RestaurantCard.*
 
-# Env
-.env
-*.env
+# Include any frontend CSS for these pages/components
+!koikhabo-frontend/src/pages/AdminDashboard.css
+!koikhabo-frontend/src/pages/AdminLogin.css
+!koikhabo-frontend/src/pages/RestaurantListing.css
+!koikhabo-frontend/src/components/RestaurantCard.css
+
+# Optionally include index.js if needed for these pages to work
+!koikhabo-frontend/src/index.js
+
+# Keep essential config files
+!.gitignore
+!package.json
+!package-lock.json
